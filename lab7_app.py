@@ -41,6 +41,7 @@ def requires_auth(view_function):
 
 
 @app.route("/")
+@requires_auth
 def index():
     return "Welcome. Visit /records to view protected data."
 
@@ -57,6 +58,12 @@ def get_records():
         records = json.load(file)
 
     return jsonify(records)
+
+
+@app.route("/status")
+@requires_auth
+def status():
+    return jsonify({"status": "authenticated"})
 
 
 if __name__ == "__main__":
