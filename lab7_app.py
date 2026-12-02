@@ -59,7 +59,7 @@ def get_records():
 
     return jsonify(records)
 
-
+# This route checks whether the user is authenticated.
 @app.route("/status")
 @requires_auth
 def status():
