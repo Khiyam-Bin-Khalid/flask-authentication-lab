@@ -1,0 +1,27 @@
+
+[
+    {
+        "id": 1,
+        "name": "Sample Record 1",
+        "category": "Theft",
+        "location": "London"
+    },
+    {
+        "id": 2,
+        "name": "Sample Record 2",
+        "category": "Vehicle Crime",
+        "location": "London"
+    },
+    {
+        "id": 3,
+        "name": "Sample Record 3",
+        "category": "Anti-social Behaviour",
+        "location": "London"
+    },
+    {
+        "id": 4,
+        "name": "Sample Record 4",
+        "category": "Burglary",
+        "location": "London"
+    }
+]
