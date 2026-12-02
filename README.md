@@ -5,46 +5,58 @@ A learning project demonstrating a Flask application protected by HTTP Basic Aut
 
 ## Features
 
-- Protects the /records endpoint.
-- Uses HTTP Basic Authentication.
-- Loads credentials from environment variables.
-- Returns records in JSON format.
-- Uses Git for version control.
+- HTTP Basic Authentication
+- Credentials stored in environment variables
+- Protected API endpoints
+- JSON records response
+- Git version control
 
 ## Requirements
 
 - Python 3
 - Flask
+- Git
 
-## Installation
+## Endpoints
 
-Activate the Python virtual environment:
+| Endpoint | Description |
+|---|---|
+| / | Welcome message (protected) |
+| /records | Display JSON records (protected) |
+| /status | Authentication status (protected) |
 
-    source venv/bin/activate
+## Run the Application
 
-Install Flask:
+### 1. Activate virtual environment
 
-    pip install Flask
+```bash
+source venv/bin/activate
+```
 
-## Configuration
+### 2. Set environment variables
 
-Set the application credentials as environment variables:
+```bash
+export APP_USERNAME="your_username"
+export APP_PASSWORD="your_password"
+```
 
-    export APP_USERNAME="student"
-    export APP_PASSWORD="your-lab-password"
+### 3. Start Flask
 
-## Run
+```bash
+python lab7_app.py
+```
 
-Start the application:
+### 4. Open the application
 
-    python lab7_app.py
+```text
+http://PUBLIC_IP:5000/
+```
 
-## Endpoint
-
-    http://YOUR_PUBLIC_IP:5000/records
-
-The /records endpoint requires valid Basic Authentication credentials.
+Replace PUBLIC_IP with your EC2 public IP address.
 
 ## Security
 
-Do not store passwords, API keys, or other secrets in source code or upload them to GitHub.
+- Credentials are stored in environment variables.
+- Passwords are not hard-coded in Python files.
+- The .env and venv/ files should not be uploaded to GitHub.
+- Use HTTPS for real applications.
